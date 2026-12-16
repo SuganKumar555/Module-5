@@ -50,12 +50,13 @@ print("Subtraction:", d.Subtraction(a, b))
 print("Division:", d.Division(a, b))
 ```
 ## Output Example
+```
 Enter first number: 20
 Enter second number: 5
 Addition: 25
 Subtraction: 15
 Division: 4.0
-
+```
 
 ✅ Result
 Thus, the program to calculate addition, subtraction and division using multiple inheritance was written and executed successfully, and the output was verified.
